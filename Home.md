@@ -1,22 +1,22 @@
 Welcome to the oneview-golang wiki!
 
-## Introduction
+# Introduction
 
 HPE OneView makes it simple to deploy and manage today’s complex hybrid cloud infrastructure. HPE OneView can help you transform your data center to software-defined, and it supports HPE’s broad portfolio of servers, storage, and networking solutions, ensuring the simple and automated management of your hybrid infrastructure. Software-defined intelligence enables a template-driven approach for deploying, provisioning, updating, and integrating compute, storage, and networking infrastructure.
 
 The HPE OneView Go SDK provides library to easily interact with HPE OneView and HPE Image Streamer REST APIs. The HPE OneView Ruby SDK enables developers to easily build integrations and scalable solutions with HPE OneView and HPE Image Streamer.
 
 You can find the latest supported HPE OneView Go SDK [here](https://github.com/HewlettPackard/oneview-golang/releases/latest)
+***
 
 ## What's New
 
 HPE OneView Go library extends support of the SDK to OneView REST API version 2200 (OneView v5.50)
 
 Please refer to [notes](https://github.com/HewlettPackard/oneview-golang/blob/master/CHANGELOG.md) for more information on the changes , features supported and issues fixed in this version
+***
 
-## Getting Started 
-
-## Installation
+# Installation
 HPE OneView SDK for Go can be installed from Source or Docker container installation methods. You can either use a docker container which will have the HPE OneView SDK for Go installed or perform local installation.
 
 ###  Docker Setup
@@ -60,7 +60,9 @@ $ export PATH=$PATH:$GOROOT/bin:$GOPATH/bin
 $ go get -u github.com/HewlettPackard/oneview-golang 
 ```
 
-## Configuration
+***
+
+# Configuration
 
 ### Environment Variables
 
@@ -178,19 +180,21 @@ ovc := ClientOV.NewOVClient(
 ```
 :lock: Tip: Check the file permissions if the password or token is stored in clear-text.
 
-## API Implementation
+***
+
+# API Implementation
 
 A detailed list of the HPE OneView REST interfaces that have been implemented in this SDK can be found in the [endpoints-support.md](https://github.com/HewlettPackard/oneview-golang/blob/master/endpoints-support.md) file.
 
 
-## Getting Help 
+# Getting Help 
 
 Are you running into a road block? Have an issue with unexpected behavior? Feel free to open a new issue on the [issue tracker](https://github.com/HewlettPackard/oneview-golang/issues/new)
 
-## License
+# License
 This project is licensed under the Apache 2.0 license. Please see [LICENSE](LICENSE) for more info.
 
-## Contributing and feature requests
+# Contributing and feature requests
 
 We welcome your contributions to the HPE OneView for Go SDK library. 
 
@@ -243,6 +247,7 @@ $ sudo make coverage-send
 
 Note: ```$ make test``` runs all the above mentioned tests.
 
+***
 ## Additional Resources 
 
 ### HPE OneView Documentation
