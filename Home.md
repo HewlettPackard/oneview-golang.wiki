@@ -16,8 +16,6 @@ Please refer to [notes](https://github.com/HewlettPackard/oneview-golang/blob/ma
 
 ## Getting Started 
 
-## Installation and Configuration
-
 ## Installation
 HPE OneView SDK for Go can be installed from Source or Docker container installation methods. You can either use a docker container which will have the HPE OneView SDK for Go installed or perform local installation.
 
