@@ -248,7 +248,7 @@ $ sudo make coverage-send
 Note: ```$ make test``` runs all the above mentioned tests.
 
 ***
-## Additional Resources 
+# Additional Resources 
 
 ### SDKs for HPE OneView 
 
